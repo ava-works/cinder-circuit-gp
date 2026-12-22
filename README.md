@@ -1,4 +1,6 @@
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-FF2D78)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+[![make.fun · best-kart-racer-game-20261222-1600](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/ava-works/cinder-circuit-gp/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/ava-works/cinder-circuit-gp/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
 
 Built for the [Make the best kart racer game](https://make.fun/bounty/best-kart-racer-game-20261222-1600) bounty on make.fun.
 
