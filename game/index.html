@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cinder Circuit GP — 16 Tracks · 12 Racers · 10 Items · 4 Cups · 5 Modes</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #10131f; height: 100%; overflow: hidden; }
+  #wrap { position: fixed; inset: 0; display: grid; place-items: center;
+          background: radial-gradient(120% 120% at 50% 0%, #232a4a 0%, #10131f 62%); }
+  canvas { display: block; width: min(100vw, calc(100vh * 1.6)); height: auto;
+           box-shadow: 0 24px 80px rgba(0,0,0,.55); border-radius: 10px; background: #7ec850; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="800"></canvas></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
